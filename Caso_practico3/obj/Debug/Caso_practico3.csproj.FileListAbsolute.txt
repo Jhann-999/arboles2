@@ -1,0 +1,10 @@
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\bin\Debug\Caso_practico3.exe.config
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\bin\Debug\Caso_practico3.exe
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\bin\Debug\Caso_practico3.pdb
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\bin\Debug\Clases.dll
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\bin\Debug\Clases.pdb
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\obj\Debug\Caso_practico3.csproj.AssemblyReference.cache
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\obj\Debug\Caso_practico3.csproj.CoreCompileInputs.cache
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\obj\Debug\Caso_pra.433E79DF.Up2Date
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\obj\Debug\Caso_practico3.exe
+C:\Users\UCA40420\Downloads\Caso_practico3\Caso_practico3\obj\Debug\Caso_practico3.pdb
